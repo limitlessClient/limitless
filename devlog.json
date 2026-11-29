@@ -1,5 +1,11 @@
 [
   {
+    "name": "Limitless 1.1.32",
+    "tag_name": "v1.1.32",
+    "published_at": "2026-11-29T16:15:24Z",
+    "body": "# Limitless Client `v1.1.32` (Minecraft 26.2 Fabric)\n\n## Что нового\n\n- **Liquid Glass** — переработано преломление заднего фона с аккуратным блюром и скруглёнными краями для HUD и меню.\n- **ClickGUI** — добавлена плавная анимация открытия подсписков и визуальная индикация вложенных настроек.\n- **HUD и InventoryHUD** — исправлены хитбоксы элементов в HUD Editor и при открытом чате; улучшен контраст и рамки слотов в `InventoryHUD` при включённом Liquid Glass.\n- **Aura** — доработана легитимная механика наведения и атак.\n- **Совместимость рендеринга** — исправлен баг с отсечением/пропаданием блоков и ESP при использовании `Sodium` и `ImmediatelyFast`.\n- **DiscordRPC** — добавлен модуль Rich Presence (`Misc → DiscordRPC`):\n  - Работает в главном меню и на сервере/в одиночной игре.\n  - Показывает сервер, таймер сессии, FPS и количество активных модулей (с поддержкой `RecordMode` и `Panic`).\n  - Поддерживает кастомный текст (`Details` / `State` с плейсхолдерами `{client}`, `{version}`, `{server}`, `{nick}`, `{fps}`, `{ping}`, `{modules}`) и свой `App ID` / ассеты.\n\n---\n\n## Установка\n\n1. Установите **Minecraft 26.2** с **Fabric Loader** (`0.19.5+`) и **Fabric API**.\n2. Установите **Fabric Language Kotlin** (`1.13.12+kotlin.2.4.0+`).\n3. Поместите `Iris.jar` (или `limitless-client.jar`) в папку `.minecraft/mods`.\n\n---\n\n## Публикация релиза (памятка)\n\n```powershell\n# 1. Запушить исходники в приватный репозиторий\ngit push origin master\n\n# 2. Опубликовать релиз с готовым билдом в публичный репозиторий\ngh release create v1.1.32 Iris.jar --repo limitlessClient/limitless --title \"Limitless 1.1.32\" --notes-file RELEASE.md --latest\n```\n"
+  },
+  {
     "name": "Limitless 1.1.31",
     "tag_name": "v1.1.31",
     "published_at": "2026-11-25T18:09:10Z",

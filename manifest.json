@@ -1,7 +1,7 @@
 {
-  "tag": "v1.1.31",
-  "version": "1.1.31",
-  "date": "2026-11-25",
+  "tag": "v1.1.32",
+  "version": "1.1.32",
+  "date": "2026-11-29",
   "launcher": {
     "file": "LimitlessLauncher.exe",
     "sha256": "7268a7a4e198104d0472ab721047ca567135e49075a337821d41016f1774820c",
@@ -10,8 +10,8 @@
   },
   "client": {
     "file": "limitless-client.jar",
-    "sha256": "d08f3e8318ffdc5a600cfa19b8ae66ad3a61322e434fcb8cfb3dc825bcc31441",
-    "size": 6210950
+    "sha256": "06140d98d3ee1fd2cdce90736031f12d0d717d4e77031113c933fba56e403d7f",
+    "size": 6266749
   },
   "mods": [
     {
