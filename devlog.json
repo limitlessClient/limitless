@@ -1,5 +1,11 @@
 [
   {
+    "name": "Limitless 1.2.12",
+    "tag_name": "v1.2.12",
+    "published_at": "2026-11-30T13:56:09Z",
+    "body": "### Клиент 1.2.12\r\n- Усилена защита `Legit` ауры от ML-детекта в длительных боях и ситуативных флагов (`LegitAimController`, `LegitAimMotor`, `AuraCombat`, `AuraLegitAim`, `AuraModule`):\r\n  - Возвращены естественные короткие паузы руки (`both == 0`) в стрейф-ПВП и убран тремор `motorNoise` при остановке прицела.\r\n  - Для `targetMotion` в `lead` добавлена визуальная задержка по `visualLag`, ослаблена/замедлена реакция на `selfPursuit` и добавлен дрейф `visualLag`/`pursuitGain` в затяжных боях.\r\n  - Сглажены скачки угловой скорости цели при проходе вплотную и откидывании (накопление `observed` за окно `>= 25 мс`, ослабление `instSelfYaw` на ближней дистанции), ослаблена линейная сцепка `wristTilt` и ограничена пиковая скорость `LegitAimMotor`.\r\n  - В `AuraCombat` добавлен запрет удара в пике быстрого разворота (`legitAimSpeed() > 380 deg/s`)."
+  },
+  {
     "name": "Limitless 1.2.11",
     "tag_name": "v1.2.11",
     "published_at": "2026-11-30T13:45:30Z",
