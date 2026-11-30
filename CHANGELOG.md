@@ -1,5 +1,10 @@
 # Limitless Client
 
+## Limitless 1.2.1
+
+### Клиент 1.2.1
+- Исправлен краш при запуске из лаунчера (`InvalidMixinException` в `runtime.client.mixins.json` из-за неполного ремаппинга `"package"` миксинов).
+
 ## Limitless 1.2.0
 
 ### Клиент 1.2.0
