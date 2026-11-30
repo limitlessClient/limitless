@@ -1,5 +1,11 @@
 # Limitless Client
 
+## Limitless 1.2.9
+
+### Клиент 1.2.9
+- `Legit` аура возвращена к стабильной откалиброванной базе (`LegitAimController`, `LegitAimMotor`, `AuraCombat`, `AuraSprint` без экспериментальных изменений, вызывавших 360°-спин, прилипание к точке и флаги античитов).
+- Смягчены микро-рывки в `PointAuraRotation` для `AutoObsidian` при точном наведении на блоки.
+
 ## Limitless 1.2.8
 
 ### Клиент 1.2.8

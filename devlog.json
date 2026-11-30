@@ -1,5 +1,11 @@
 [
   {
+    "name": "Limitless 1.2.9",
+    "tag_name": "v1.2.9",
+    "published_at": "2026-11-30T13:25:05Z",
+    "body": "### Клиент 1.2.9\r\n- `Legit` аура возвращена к стабильной откалиброванной базе (`LegitAimController`, `LegitAimMotor`, `AuraCombat`, `AuraSprint` без экспериментальных изменений, вызывавших 360°-спин, прилипание к точке и флаги античитов).\r\n- Смягчены микро-рывки в `PointAuraRotation` для `AutoObsidian` при точном наведении на блоки."
+  },
+  {
     "name": "Limitless 1.2.8",
     "tag_name": "v1.2.8",
     "published_at": "2026-11-30T13:11:43Z",
