@@ -1,5 +1,10 @@
 # Limitless Client
 
+## Limitless 1.2.3
+
+### Клиент 1.2.3
+- Исправлен краш при запуске из лаунчера (`ClassNotFoundException: runtime.core.p.Provider` из-за переименования класса ProGuard при зашифрованной строке `Class.forName`).
+
 ## Limitless 1.2.2
 
 ### Клиент 1.2.2
