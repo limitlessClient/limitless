@@ -1,5 +1,13 @@
 # Limitless Client
 
+## Limitless 1.2.15
+
+### Клиент 1.2.15
+- **Xray (`SodiumBlockCullMixin`, `SodiumLightPipelineMixin`, `SodiumEntityCullMixin`, `SodiumRayCullMixin`, `CameraMixin`, `BlockStateBaseMixin`, `EntityCullingMixin`)**: исправлено отображение и освещение граней блоков в Sodium, отключено ошибочное скрытие мобов/сущностей и исправлен их рендер сквозь блоки при активном Xray.
+- **BoatFly (`BoatFlyModule`, `AbstractBoatMixin`, `ClientPacketListenerMixin`, `ScreenEffectRendererMixin`, `KeyboardInputMixin`)**: добавлен новый модуль полёта на лодке с настройкой горизонтальной/вертикальной скорости, режимом `NoClip` для пролёта сквозь стены, защитой от серверных киков/флагов и отключением затемнения экрана внутри блоков.
+- **FreeCam (`KeyboardInputMixin`)**: заблокирована отправка прыжка и приседания реальному игроку на сервер при активной свободной камере.
+- **Выбор блоков V2 (`BlockListModal`, `ClickGuiScreen`)**: исправлен приоритет ввода текста и клавиш при открытом окне выбора блоков (`BlockESP`), добавлено полное перекрытие фоновых карточек и описаний меню, скрытие плейсхолдера поиска при клике, кнопка очистки запроса, а также перетаскивание окна за шапку и drag-and-drop карточек блоков между колонками с анимацией.
+
 ## Limitless 1.2.14
 
 ### Клиент 1.2.14

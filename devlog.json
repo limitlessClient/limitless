@@ -1,5 +1,11 @@
 [
   {
+    "name": "Limitless 1.2.15",
+    "tag_name": "v1.2.15",
+    "published_at": "2026-12-06T18:44:11Z",
+    "body": "### Клиент 1.2.15\r\n- **Xray (`SodiumBlockCullMixin`, `SodiumLightPipelineMixin`, `SodiumEntityCullMixin`, `SodiumRayCullMixin`, `CameraMixin`, `BlockStateBaseMixin`, `EntityCullingMixin`)**: исправлено отображение и освещение граней блоков в Sodium, отключено ошибочное скрытие мобов/сущностей и исправлен их рендер сквозь блоки при активном Xray.\r\n- **BoatFly (`BoatFlyModule`, `AbstractBoatMixin`, `ClientPacketListenerMixin`, `ScreenEffectRendererMixin`, `KeyboardInputMixin`)**: добавлен новый модуль полёта на лодке с настройкой горизонтальной/вертикальной скорости, режимом `NoClip` для пролёта сквозь стены, защитой от серверных киков/флагов и отключением затемнения экрана внутри блоков.\r\n- **FreeCam (`KeyboardInputMixin`)**: заблокирована отправка прыжка и приседания реальному игроку на сервер при активной свободной камере.\r\n- **Выбор блоков V2 (`BlockListModal`, `ClickGuiScreen`)**: исправлен приоритет ввода текста и клавиш при открытом окне выбора блоков (`BlockESP`), добавлено полное перекрытие фоновых карточек и описаний меню, скрытие плейсхолдера поиска при клике, кнопка очистки запроса, а также перетаскивание окна за шапку и drag-and-drop карточек блоков между колонками с анимацией."
+  },
+  {
     "name": "Limitless 1.2.14",
     "tag_name": "v1.2.14",
     "published_at": "2026-12-06T18:14:00Z",
