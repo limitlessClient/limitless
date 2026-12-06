@@ -1,5 +1,10 @@
 # Limitless Client
 
+## Limitless 1.2.16
+
+### Клиент 1.2.16
+- **EntityCulling / Xray (`EntityCullingMixin`)**: исправлен краш на этапе `preLaunch`/`PREPARE` миксинов при установленном моде `EntityCulling` — вместо самого `@Mixin`-класса `CullableMixin` перехват перенесён на `OcclusionCullingInstance#isAABBVisible` (Xray и FreeCam по-прежнему отключают отсечение мобов и block-entity без конфликта миксинов).
+
 ## Limitless 1.2.15
 
 ### Клиент 1.2.15
