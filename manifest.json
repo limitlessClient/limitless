@@ -1,17 +1,17 @@
 {
-  "tag": "v1.2.13",
-  "version": "1.2.13",
-  "date": "2026-11-30",
+  "tag": "v1.2.14",
+  "version": "1.2.14",
+  "date": "2026-12-06",
   "launcher": {
     "file": "FabricLauncher.exe",
-    "sha256": "ee54c71011eb39e634dbc728cb06301f5ec20b362c166eaf6f6ae19adcc78700",
+    "sha256": "63dee158a4bff5c4baf24041eb8373d726622fd503e96e33f5604793a6a18879",
     "size": 6067712,
-    "version": "1.8.5"
+    "version": "1.8.6"
   },
   "client": {
     "file": "limitless-client.jar",
-    "sha256": "72dfa54ae0d03e3dc01480e3ab082f3b817fc236d4b9bcc30f7eb42fec3dd0b2",
-    "size": 6313032
+    "sha256": "67f2be1dbf683d904c03774757b1bc9ea4a443874328db02985263e234dde2ee",
+    "size": 6350516
   },
   "mods": [
     {

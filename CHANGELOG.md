@@ -1,5 +1,14 @@
 # Limitless Client
 
+## Limitless 1.2.14
+
+### Клиент 1.2.14
+- **Scaffold (`ScaffoldModule`)**: переработана система строительства — режимы `Eagle`, `Human` и `Telly`, выбор вращения (`Normal` с реальной камерой и нативным кликом / `Silent` с `moveFix`), `Straight`, `Keep Y`, `Tower`, `Sneak Edge`, `Auto Refill` и настройка задержек/скорости поворота.
+- **ESP и HUD (`ESPModule`, `HUD`, `ItemEntityRendererMixin`)**: добавлены стили `Neon`, `Soft Bloom`, `Chams + Glow`, `Chams + Neon` и `Wireframe`, подсветка и трейсеры для выброшенных предметов (`Items`), а также полоса здоровья (`Health Bar`) в 2D-боксах.
+- **Aura (`LegitAimController`, `LegitAimMotor`, `AuraModule`)**: добавлена задержка зрительной реакции и биометрический дрейф параметров, а при выключении или открытии экрана камера теперь плавно доезжает (`coastingOut`) или возвращается (`Silent`) без резкого рывка за 1 тик.
+- **Визуалы и Discord RPC (`LiquidGlassModule`, `DiscordRPCModule`, `DiscordIpcClient`)**: обновлены шейдеры размытия и двойного свечения, повышена стабильность рабочего потока и переподключения Discord IPC.
+- **Лаунчер `1.8.6` (`game.rs`)**: добавлен флаг JVM `-XX:-UseBASE64Intrinsics` при запуске игры.
+
 ## Limitless 1.2.13
 
 ### Клиент 1.2.13
