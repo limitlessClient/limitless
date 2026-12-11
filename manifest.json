@@ -10,8 +10,8 @@
   },
   "client": {
     "file": "limitless-client.jar",
-    "sha256": "9f363a8cc0acd60a674c1a0e17b83974ac7f7e5354bfebc4dea750c7a7af1012",
-    "size": 6552082
+    "sha256": "43dac6770880f8a52ecd498bcbad4762b0d9051a91f6391f720a7750a9553e2a",
+    "size": 6551646
   },
   "mods": [
     {
