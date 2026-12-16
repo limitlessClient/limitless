@@ -1,6 +1,6 @@
 # Limitless Client
 
-[Открыть сайт](https://limitlessclient.github.io/limitless/) · [Скачать лаунчер](https://github.com/limitlessClient/limitless/releases/latest/download/LimitlessLauncher.exe) · [Скачать мод](https://github.com/limitlessClient/limitless/releases/latest/download/limitless-client.jar)
+[Открыть сайт](https://limitlessclient.github.io/limitless/) · [Скачать лаунчер](https://github.com/limitlessClient/limitless/releases/latest/download/FabricLauncher.exe) · [Скачать мод](https://github.com/limitlessClient/limitless/releases/latest/download/limitless-client.jar)
 
 Готовые сборки клиента и лаунчера находятся в Releases. История изменений находится в CHANGELOG.md.
 

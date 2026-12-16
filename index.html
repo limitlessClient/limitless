@@ -583,7 +583,7 @@
       <a href="#faq">FAQ</a>
     </nav>
     <a class="acc-link" href="https://get.fgfjnker.workers.dev/account">Кабинет</a>
-    <a class="btn mag" href="https://github.com/limitlessClient/limitless/releases/latest/download/LimitlessLauncher.exe">Скачать</a>
+    <a class="btn mag" href="https://github.com/limitlessClient/limitless/releases/latest/download/FabricLauncher.exe">Скачать</a>
   </header>
 
   <section class="hero" id="top">
@@ -606,7 +606,7 @@
       <h1>Limitless <span class="word">Client</span></h1>
       <p class="tagline">Прокачай свой скилл и <span class="rot" id="rot"><i class="on">побеждай всех</i><i>забирай топ</i><i>катай красиво</i><i>играй без лимитов</i></span></p>
       <div class="cta">
-        <a class="btn big mag" href="https://github.com/limitlessClient/limitless/releases/latest/download/LimitlessLauncher.exe">
+        <a class="btn big mag" href="https://github.com/limitlessClient/limitless/releases/latest/download/FabricLauncher.exe">
           <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
           Скачать для Windows
         </a>
@@ -788,7 +788,7 @@
         <div class="final-bg" id="finalBg"></div>
         <h2 class="split">Готов <span class="grad">побеждать?</span></h2>
         <p class="sub">Последняя версия — всегда по этой кнопке.</p>
-        <a class="btn big mag" href="https://github.com/limitlessClient/limitless/releases/latest/download/LimitlessLauncher.exe"><svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Скачать Limitless Client</a>
+        <a class="btn big mag" href="https://github.com/limitlessClient/limitless/releases/latest/download/FabricLauncher.exe"><svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Скачать Limitless Client</a>
         <p class="sub" style="margin-top:18px"><a href="https://github.com/limitlessClient/limitless/releases/latest/download/limitless-client.jar" download>Только мод (.jar)</a></p>
       </div>
     </section>
@@ -1242,11 +1242,22 @@
     else addEventListener("scroll", () => { header.classList.toggle("scrolled", scrollY > 20); }, { passive: true });
 
     // ---------- data: the newest version, the launcher's size, the devlog ----------
-    fetch("manifest.json").then((r) => r.ok ? r.json() : Promise.reject()).then((m) => {
-      $("#ver").textContent = "v" + m.version + " · Minecraft 26.2 · Windows 10/11";
-      $("#badgeVer").textContent = "v" + m.version;
-      if (m.launcher && m.launcher.size) $("#size").textContent = (m.launcher.size / 1048576).toFixed(1) + " МБ";
-    }).catch(() => {});
+    const releaseData = async (path) => {
+      const response = await fetch(path + "?minute=" + Math.floor(Date.now() / 60000), {cache: "no-store"});
+      if (!response.ok) throw new Error("Release data unavailable");
+      return response.json();
+    };
+    const manifest = releaseData("manifest.json").catch(() => null);
+    function showRelease(tag) {
+      $("#ver").textContent = tag + " · Minecraft 26.2 · Windows 10/11";
+      $("#badgeVer").textContent = tag;
+      $("#badgeTx").textContent = "Что нового в клиенте";
+    }
+    manifest.then((m) => {
+      if (!m?.version) return;
+      showRelease("v" + m.version);
+      if (m.launcher?.size) $("#size").textContent = (m.launcher.size / 1048576).toFixed(1) + " МБ";
+    });
     const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
     const inline = (s) => esc(s).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>");
     const notes = (md) => {
@@ -1273,13 +1284,19 @@
       end();
       return out;
     };
-    fetch("devlog.json").then((r) => r.ok ? r.json() : Promise.reject()).then((list) => {
+    Promise.all([manifest, releaseData("devlog.json")]).then(([m, list]) => {
+      const tag = m?.version ? "v" + m.version : list[0]?.tag_name;
+      if (tag) {
+        showRelease(tag);
+        const current = list.find((entry) => entry.tag_name === tag);
+        list = [current || {tag_name: tag, name: "Свежий релиз", body: "Описание обновления скоро появится."},
+          ...list.filter((entry) => entry.tag_name !== tag)];
+      }
       logs.innerHTML = list.slice(0, 6).map((r, i) => {
         const d = r.published_at ? new Date(r.published_at).toLocaleDateString("ru-RU", { day: "numeric", month: "long", year: "numeric" }) : "";
         return '<details class="log reveal"' + (i === 0 ? " open" : "") + "><summary><span class=\"tag\">" + esc(r.tag_name || "") + '</span><span class="name">' + esc(r.name || r.tag_name || "") + '</span><span class="date">' + d + '</span></summary><div class="body">' + notes(r.body) + "</div></details>";
       }).join("") || '<p class="log-note">Пока пусто.</p>';
       $$(".log.reveal", logs).forEach((el, i) => { el.style.transitionDelay = i * 80 + "ms"; io.observe(el); });
-      if (list[0] && list[0].name) $("#badgeTx").textContent = list[0].name;
     }).catch(() => { logs.innerHTML = '<p class="log-note">Девлог сейчас недоступен.</p>'; });
   </script>
 </body>
