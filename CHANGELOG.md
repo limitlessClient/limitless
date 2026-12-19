@@ -1,5 +1,15 @@
 # Limitless Client
 
+## Limitless 1.2.23
+
+﻿## Limitless 1.2.23 (Minecraft 26.2 Fabric)
+
+- **Android-лаунчер Limitless Mobile** (Limitless-mobile.apk) — полностью кастомный тёмный UI (Главная, Моды, Настройки, Аккаунты), автовыбор LTW (OpenGL ES 3.2), встроенные FPS-моды (Sodium, FerriteCore, ImmediatelyFast), Iris + шейдеры (MakeUp-UltraFast, ComplementaryUnbound), кнопка ClickGUI под правый большой палец (limitless_controls_v3).
+- **Оптимизация рендера (ПК + Android)** — 1-проходный MRT fused FSR (5-tap cross YCoCg + RCAS) на мобильном, -Dorg.lwjgl.util.NoChecks=true + G1GC-флаги, chunk_builder_threads: 3, кэш модулей и удаление аллокаций лямбд в LevelRendererMixin, мобильный draw-call culling.
+- **Frame Gen 2× / 3× (Optical Flow)** — опциональная интерполяция промежуточных кадров в GlSurfaceMixin (-Dlimitless.fg=0|2|3) с автоотключением ниже ~28 FPS и лимитом pacing ≤ 6 мс.
+- **Живые видео-фоны в релизе** — расширенный поиск fmpeg, автоскачивание fmpeg-win32-x64 на Windows при включённом Live Video, живой статус в меню и авто-включение по умолчанию на ПК.
+
+
 ## Limitless 1.2.22
 
 ### Клиент 1.2.22
