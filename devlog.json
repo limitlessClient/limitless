@@ -1,5 +1,17 @@
 [
   {
+    "name": "Limitless 1.2.22",
+    "tag_name": "v1.2.22",
+    "published_at": "2026-12-19T16:50:11Z",
+    "body": "### Клиент 1.2.22\r\n- **Обои и 60 FPS видео (`WallpaperManager`, `MainMenuV2Renderer`)** — переведена автозагрузка обоев и видео на публичный CDN GitHub Releases (`limitlessClient/limitless/releases/download/wallpapers-v1/` вместо приватного `limitless-source`), исправлен сброс таймера `startNs` после старта `ffmpeg` и длинных пауз, добавлен аккуратный бейдж `LIVE` на карточках с живым видео в карусели."
+  },
+  {
+    "name": "Limitless Wallpapers Pack v1",
+    "tag_name": "wallpapers-v1",
+    "published_at": "2026-12-19T16:48:50Z",
+    "body": "4K wallpapers, contrast variants, and 60fps seamless live videos for Limitless Client."
+  },
+  {
     "name": "Limitless 1.2.21",
     "tag_name": "v1.2.21",
     "published_at": "2026-12-19T16:36:20Z",

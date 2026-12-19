@@ -1,5 +1,14 @@
 # Limitless Client
 
+## Limitless 1.2.22
+
+### Клиент 1.2.22
+- **Обои и 60 FPS видео (`WallpaperManager`, `MainMenuV2Renderer`)** — переведена автозагрузка обоев и видео на публичный CDN GitHub Releases (`limitlessClient/limitless/releases/download/wallpapers-v1/` вместо приватного `limitless-source`), исправлен сброс таймера `startNs` после старта `ffmpeg` и длинных пауз, добавлен аккуратный бейдж `LIVE` на карточках с живым видео в карусели.
+
+## Limitless Wallpapers Pack v1
+
+4K wallpapers, contrast variants, and 60fps seamless live videos for Limitless Client.
+
 ## Limitless 1.2.21
 
 ### Клиент 1.2.21
