@@ -1,5 +1,11 @@
 [
   {
+    "name": "Limitless 1.2.21",
+    "tag_name": "v1.2.21",
+    "published_at": "2026-12-19T16:36:20Z",
+    "body": "### Клиент 1.2.21\r\n- **Config Manager V2 (`ClickGuiScreen`)** — добавлены `Paste`, `Folder`, `Refresh`, `Copy`, `Clone`, inline `Rename`, подтверждение удаления в 2 клика (`Sure?`), строка `Cloud Sync` (`Accounts`, `Upload`, `Download`), скролл колесом, двойной клик для загрузки, счётчик модулей и toast-уведомления.\r\n- **BlockSelection (`Pulse`)** — переведён рендер звёзд и туманностей на аддитивный see-through бленд, осветлено стекло и усилены рёбра с мягким аддитивным ореолом.\r\n- **PearlChaser и ProjectileTracker** — исправлены `ConcurrentModificationException` (переход на `CopyOnWriteArrayList`), выход за границы при пустых/коротких путях, сбой `lastTick` при смене мира, мгновенный проброс состояний `when (throwState)` (без двойного срабатывания за тик), учёт `onGround()` в вертикальной скорости, застревание кэша при смене мира, нормали линий и лишние `.setNormal`/`.setLineWidth` на квадратах."
+  },
+  {
     "name": "Limitless 1.2.20",
     "tag_name": "v1.2.20",
     "published_at": "2026-12-19T16:07:11Z",

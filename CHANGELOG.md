@@ -1,5 +1,12 @@
 # Limitless Client
 
+## Limitless 1.2.21
+
+### Клиент 1.2.21
+- **Config Manager V2 (`ClickGuiScreen`)** — добавлены `Paste`, `Folder`, `Refresh`, `Copy`, `Clone`, inline `Rename`, подтверждение удаления в 2 клика (`Sure?`), строка `Cloud Sync` (`Accounts`, `Upload`, `Download`), скролл колесом, двойной клик для загрузки, счётчик модулей и toast-уведомления.
+- **BlockSelection (`Pulse`)** — переведён рендер звёзд и туманностей на аддитивный see-through бленд, осветлено стекло и усилены рёбра с мягким аддитивным ореолом.
+- **PearlChaser и ProjectileTracker** — исправлены `ConcurrentModificationException` (переход на `CopyOnWriteArrayList`), выход за границы при пустых/коротких путях, сбой `lastTick` при смене мира, мгновенный проброс состояний `when (throwState)` (без двойного срабатывания за тик), учёт `onGround()` в вертикальной скорости, застревание кэша при смене мира, нормали линий и лишние `.setNormal`/`.setLineWidth` на квадратах.
+
 ## Limitless 1.2.20
 
 ### Клиент 1.2.20
