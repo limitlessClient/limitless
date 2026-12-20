@@ -1,5 +1,11 @@
 [
   {
+    "name": "Limitless 1.2.24",
+    "tag_name": "v1.2.24",
+    "published_at": "2026-12-20T14:58:24Z",
+    "body": "### Клиент 1.2.24\r\n- **Нативный плеер live-обоев без `ffmpeg` на Windows (`NativeVideoBridge`, `limitless_ui.dll`)** — встроенный декодер Windows Media Foundation (NVDEC / QuickSync / AMF) с GPU-конверсией `NV12 → RGBA` (BT.709) и GPU-размытием: честные `2560×1440 @ 50 fps` без даунскейла в `720p30`, точный пейсинг по `QPC` и бесшовный цикл (`ffmpeg` оставлен только как fallback для не-Windows).\r\n- **Исправлены полосы и мигание live-обоев (`WallpaperManager`)** — убран double-buffered PBO, исправлена гонка потоков при смене видео (`videoSessionGen`), утечка буферов (`ArrayDeque`) и вспышки неинициализированного/старого кадра (`videoHasValidFrame`, `NativeImage(..., true)`).\r\n- **Читаемость белого текста (`MainMenuV2Renderer`, `rounded_blur.fsh`, `rounded_blur_squircle.fsh`)** — мягкие тени под заголовками, кнопками и подписями главного меню, плюс адаптивный тёмный scrim для `BM_FROST` / `BM_FROST_VIVID` на светлых фонах.\r\n- **Исправлен откат ресурспаков при запуске (`TextureAtlasAnimationMixin`)** — защищены `uploadInitialContents` и `uploadAnimationFrames` при `Globals == null`.\r\n- **Новые live-обои** — включён `02_obsidian_citadel` (`2K @ 50 fps`, загружен в `wallpapers-v1` вместе с `01`, `05`, `06`, `08`)."
+  },
+  {
     "name": "Limitless 1.2.23",
     "tag_name": "v1.2.23",
     "published_at": "2026-12-19T19:57:16Z",

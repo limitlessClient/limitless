@@ -1,7 +1,7 @@
 {
-  "tag": "v1.2.23",
-  "version": "1.2.23",
-  "date": "2026-12-19",
+  "tag": "v1.2.24",
+  "version": "1.2.24",
+  "date": "2026-12-20",
   "launcher": {
     "file": "FabricLauncher.exe",
     "sha256": "63dee158a4bff5c4baf24041eb8373d726622fd503e96e33f5604793a6a18879",
@@ -10,18 +10,14 @@
   },
   "client": {
     "file": "limitless-client.jar",
-    "sha256": "568682a4acbb89204b8b5049c897ba1c6e5b73822d17181a84883113294c6ca8",
-    "size": 6651796
-  },
-  "android": {
-    "file": "Limitless-mobile.apk",
-    "sha256": "ed55f12935e12a1351dc16117008fd9f74fc57d0ba347d518af6415ff1df0b9f",
-    "size": 83538696
+    "sha256": "8790b821620ce94b6ce67ab5d685033243153a0d8c0ff045ea03d187bd8a1437",
+    "size": 6772729
   },
   "mods": [
     {
       "slug": "sodium",
       "file": "sodium.jar",
+      "dest": "sodium-fabric-0.9.2+mc26.2.jar",
       "sha1": "62a70961a5b3e06938e06ab5f2dc4c5a51cf3323",
       "size": 1885572
     }
