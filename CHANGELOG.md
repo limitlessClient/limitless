@@ -1,5 +1,13 @@
 # Limitless Client
 
+## Limitless 1.3.3
+
+### Клиент 1.3.3
+- **Честный GPU V3 Gaussian блюр фона без осерения (`RenderUtils`, `MainMenuV2Renderer`)** — фон главного меню (статика и live-видео) и `HudEditorScreen` переведены на ту же V3-пирамиду Гаусса, что используется в HUD и ClickGUI (`down13 → сепарабельный Гаусс → tent → dither`) с `uSat = 1.0f` и `uDarken = 0.0f` (без осерения и затемнения). Добавлено временное переключение `GL_LINEAR`/`GL_CLAMP_TO_EDGE` на `srcGlTex`, чтобы края обоев из ресурспака не подтягивались в блюр.
+- **Исправлен `HudEditorScreen` из главного меню (`MainMenuV2Renderer`, `HudEditorScreen`)** — `liquidGlassSource()` больше не берёт дефолтную картинку и использует активные обои (`WallpaperManager.activeSharpImage()` / `activeStamp()`); `drawEditorBackdrop` теперь двигается с `MenuParallax`, обновляет `setMenuCrop(...)` синхронно со стеклом и блюром карточек и крутит живое видео в 50 fps. Интерфейс редактора обновлён в стиле frosted glass главного меню (общие `menuSquircle`/`menuCornerRadius`, плавный нижний док, тихие подсказки, тонкий инспектор).
+- **Убрано увеличение карточек и текста при наведении (`MainMenuV2Renderer`)** — удалён hover-zoom `1.016x` на 5 основных карточках главного меню.
+- **Контрастные 2K50 live-обои (`wallpapers-v1`, `WallpaperManager`)** — все 8 готовых видео (`01`–`08`) перекодированы с 4K-постобработкой (Clarity + UnsharpMask + Contrast `1.16` + Color `1.12`) и перезалиты в `wallpapers-v1`; включены новые LIVE-обои `03_deep_caverns`, `04_nether_bastion` и `07_golden_meadow`. Автообработка добавлена в `render_wallpapers.py` для будущих рендеров (`09`–`12`).
+
 ## Limitless 1.3.2
 
 ### Клиент 1.3.2
