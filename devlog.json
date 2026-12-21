@@ -1,5 +1,11 @@
 [
   {
+    "name": "Limitless 1.3.4",
+    "tag_name": "v1.3.4",
+    "published_at": "2026-12-21T14:34:56Z",
+    "body": "### Клиент 1.3.4\r\n- **Кастомная 3D-заставка загрузки Limitless (`LimitlessEarlySplash`, `LimitlessSplashOverlay`, `LoadingOverlayMixin`)** — вместо стандартного экрана Mojang добавлена 60 FPS видео-заставка (3D-сцена Minecraft с OptiX temporal denoiser, мгновенное `preLaunch`-окно поверх всех окон с иконкой в панели задач и шрифтом `Inter`, а затем плавный переход в игровой оверлей с прогресс-баром).\r\n- **Живой блюр и Liquid Glass по видео-обоям (`WallpaperManager`, `RenderUtils`, `MainMenuV2Renderer`)** — кнопки, карточки и стеклянные панели главного меню теперь размывают и преломляют актуальный кадр активных видео-обоев в реальном времени (вместо статичной картинки).\r\n- **Новые контрастные 2K50 live-обои (`wallpapers-v1`, `WallpaperManager`)** — загружены и включены `09_sky_sanctuary`, `10_coral_lagoon` и `11_alpine_peaks`.\r\n- **Android-лаунчер Limitless Mobile: автообновление клиента (`Profile`, `ClientUpdater`, `LauncherActivity`, `LauncherUi`)** — лаунчер теперь проверяет `manifest.json`, скачивает свежий `limitless-client.jar` (с fallback Workers → GitHub), проверяет ZIP-сигнатуру, размер и SHA-256, атомарно обновляет мод и не затирает более новую версию встроенным ассетом из APK. APK добавлен в релиз и на сайт."
+  },
+  {
     "name": "Limitless 1.3.3",
     "tag_name": "v1.3.3",
     "published_at": "2026-12-20T17:05:00Z",

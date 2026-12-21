@@ -1,7 +1,7 @@
 {
-  "tag": "v1.3.3",
-  "version": "1.3.3",
-  "date": "2026-12-20",
+  "tag": "v1.3.4",
+  "version": "1.3.4",
+  "date": "2026-12-21",
   "launcher": {
     "file": "FabricLauncher.exe",
     "sha256": "63dee158a4bff5c4baf24041eb8373d726622fd503e96e33f5604793a6a18879",
@@ -10,8 +10,8 @@
   },
   "client": {
     "file": "limitless-client.jar",
-    "sha256": "5c7703aba548b1ebe4df686d1ed6ae71efa977a1356b2d0605573a3927e7c86e",
-    "size": 6776549
+    "sha256": "5d0719d41b284b2f5c854bc2d512396bb3161c928bbdc76cb152f4500f8d6325",
+    "size": 12767532
   },
   "mods": [
     {
@@ -21,5 +21,10 @@
       "sha1": "62a70961a5b3e06938e06ab5f2dc4c5a51cf3323",
       "size": 1885572
     }
-  ]
+  ],
+  "android": {
+    "file": "Limitless-mobile.apk",
+    "sha256": "cec3476407227f660a187b58e84def4cab9ace0e28cbd947578bf4bbafdfa3a0",
+    "size": 84432729
+  }
 }
