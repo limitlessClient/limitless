@@ -1,5 +1,11 @@
 [
   {
+    "name": "Limitless 1.3.5",
+    "tag_name": "v1.3.5",
+    "published_at": "2026-12-22T17:35:44Z",
+    "body": "### Клиент 1.3.5\r\n- **Размер клиента уменьшен почти вдвое (12.18 МБ → 6.69 МБ)** — видео-заставка `loading_splash.mp4` вынесена из JAR на CDN (`wallpapers-v1`) и скачивается один раз в кэш `cache/loading_splash_v1.mp4` через Workers → GitHub (`LimitlessSplashOverlay`, `LimitlessEarlySplash`). Внутри JAR остался только лёгкий постер `loading_splash_poster.jpg`.\r\n- **Исправлено пропадание текста и UI при ресайзе, F11 и смене монитора (`renderer.rs`, `BetaRenderBridge`, `RenderUtils`)** — убран кэш `attached_target_tex` в `limitless_ui.dll` (теперь текстура цели всегда перепривязывается с проверкой `FRAMEBUFFER_COMPLETE`, отвязкой после кадра и сохранением `READ_FRAMEBUFFER_BINDING`), добавлен сброс кэшей текстур/ножниц при смене размера/DPI/`targetTexId`, и исправлен сброс кэшей блюра при ресайзе в `RenderUtils.performCopy()`.\r\n- **AutoObsidian: меньше пропусков и ложных стопов (`LakeFlow`, `SlimeHand`)** — отбрасываются пустые полосы с `0` кубов, не срабатывает «лава впереди не замерзает» на воздушных дырах (`!legs.overHole`), увеличены `PLACE_TRIES` (`3 → 4`), пауза после `Fail[]` (`80 → 110 мс`), `BLOCKED_MS` (`300 → 650 мс`, `1300 мс` для соседнего блока пола), порог `missTimes` (`2 → 3`) и `STUCK_CELL_TIMES` (`3 → 4`); незамёрзшая лава больше не помечается как `F_DEAD`. `PitExit` по-прежнему ставит опорный блок только на `isSource`-лаву."
+  },
+  {
     "name": "Limitless 1.3.4",
     "tag_name": "v1.3.4",
     "published_at": "2026-12-21T14:34:56Z",
