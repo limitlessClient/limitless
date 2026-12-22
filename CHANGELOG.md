@@ -1,5 +1,10 @@
 # Limitless Client
 
+## Limitless 1.3.6
+
+### Клиент 1.3.6
+- **AutoObsidian: быстрый обход дыр и без ложных «стою 5 с» (`LakeFlow`, `ClearAhead`)** — исправлена регрессия из `1.3.5`, из-за которой воздушная дыра (`overHole`) помечалась `F_NOCENTRE` вместо `F_DEAD` и бот 4 раза подряд шёл в ту же дыру; теперь дыра после `500 мс` помечается `F_DEAD` (+ `routeMemory.failed`) и сразу перепланируется. В `stuckHere()` возвращён `legs.blockedFloor != null` → `F_DEAD`. Добавлена компенсация `movedAt`/`cubeAt` за время пауз (`INVENTORY`/`REPAIR`/`SHULKER`), сброс `breakingBlock = null` при ранних выходах и паузах `> 300 мс` в `ClearAhead` (свежий `startDestroyBlock`/`clickAttack()` после инвентаря), а в `standText()` добавлены `экран`, `use` и `idle`.
+
 ## Limitless 1.3.5
 
 ### Клиент 1.3.5
