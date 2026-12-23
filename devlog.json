@@ -1,5 +1,11 @@
 [
   {
+    "name": "Limitless 1.3.9",
+    "tag_name": "v1.3.9",
+    "published_at": "2026-12-23T15:38:07Z",
+    "body": "### Клиент 1.3.9\r\n- **AutoObsidian: полная переработка ходьбы (`StripWalker`, `DigRun`, `LakeRouter`, `LakeFlow`)** — убран костыльный цикл `впереди дыра ... F_DEAD`: `StripWalker` переписан на pure-pursuit с адаптивным lookahead (`0.95..1.85`), направленной проверкой опасностей по реальному вектору движения и ширине тела (игнорирует дыры позади) и скольжением по свободной оси на диагональных углах. В `DigRun.build()` подход стартует с ближайшей проходимой клетки и останавливается перед `!r.canEnter`, а в `LakeRouter.clear()` убран обход `i != startI`.\r\n- **Исправлены мерцание неба и визуалы сквозь стены (`SkyShader`, `ChamsRenderTypeHelper`, `BlockSelectionModule`, `RenderUtils`)** — `ChamsRenderTypeHelper` переписан на публичные геттеры `RenderPipeline` и публичный `RenderType.create` без хрупкой рефлексии, с уникальными `location`/`sortKey` для `getTranslucentColor(seeThrough)` и без вечного кэширования ошибок (`org -> org` при разовом сбое больше не ломает ESP/BlockESP/BlockSelection на весь запуск); в `BlockSelectionModule` (Plasma) добавлено сохранение/восстановление `depthMask`, `cull`, `blend`, `VAO`/`VBO`; в `SkyShader` убран `GL_DEPTH_TEST` на FBO без depth-аттачмента и `texture(uDepth, uv)` заменён на точный `texelFetch`; в `RenderUtils.blurTextureV3()` добавлено сохранение/восстановление `GL_COLOR_WRITEMASK`."
+  },
+  {
     "name": "Limitless 1.3.8",
     "tag_name": "v1.3.8",
     "published_at": "2026-12-22T18:57:08Z",
