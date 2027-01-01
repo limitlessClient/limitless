@@ -1,5 +1,10 @@
 # Limitless Client
 
+## Limitless 1.3.19
+
+### Клиент 1.3.19
+- **Исправлено: у Dynamic Island / Notch пропадали размытие и окантовка** — это случалось при выключенном `Card Blur` или включённом `Test → Beta Render`.
+
 ## Limitless 1.3.18
 
 ### Клиент 1.3.18
